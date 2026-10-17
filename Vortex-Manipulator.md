@@ -23,8 +23,8 @@ Some dimensions start locked in each new VM. The first time you try to jump to o
 Every jump into a different dimension has a 1 in 40 chance of throwing you into The Lost Reality instead.
 
 # Security
-Isomorphic lock: only the owner and players they authorise can use it.
+**Isomorphic lock**: only the owner and players they authorise can use it.
 <img width="1482" height="35" alt="Screenshot 2026-10-17 232323" src="https://github.com/user-attachments/assets/4b462815-6c79-431c-93a7-e836073f8507" />
-Block incoming: stops other players jumping to you.
+**Block incoming**: stops other players jumping to you.
 <img width="1482" height="35" alt="Screenshot 2026-10-17 232323" src="https://github.com/user-attachments/assets/a1fdb42d-4b15-41c5-9263-67a2108592d3" />
-Self-destruct: the owner can arm it, and cancel it before it finishes.
+**Self-destruct**: the owner can arm it, and cancel it before it finishes.
