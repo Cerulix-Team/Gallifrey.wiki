@@ -20,9 +20,9 @@ Some dimensions start locked in each new VM. The first time you try to jump to o
 <img width="661" height="602" alt="image" src="https://github.com/user-attachments/assets/6880a299-3a51-4103-b58a-028ae68557f3" />
 
 # Dimensional drift
-Every jump into a different dimension has a 1 in 40 chance of throwing you into [[Dimensions#lost-reality|Lost Reality]] instead.
-Security
-## Isomorphic lock: only the owner and players they authorise can use it.
-Block incoming: stops other players jumping to you.
+Every jump into a different dimension has a 1 in 40 chance of throwing you into The Lost Reality instead.
 
-## Self-destruct: the owner can arm it, and cancel it before it finishes.
+# Security
+Isomorphic lock: only the owner and players they authorise can use it.
+Block incoming: stops other players jumping to you.
+Self-destruct: the owner can arm it, and cancel it before it finishes.
