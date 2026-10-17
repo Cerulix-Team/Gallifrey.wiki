@@ -1,5 +1,5 @@
 Every portal is lit by using a White Point Star on the frame, unless noted otherwise. Portals remember where you came from, so stepping back through one takes you home.
-<img width="692" height="652" alt="image" src="https://github.com/user-attachments/assets/4fbc3a73-af4c-44aa-9654-7ea198b34446" />
+<img width="1392" height="1320" alt="dimension_portals" src="https://github.com/user-attachments/assets/be5119b9-34ee-4581-8e97-931aa1fe1f57" />
 
 # Gallifrey
 Home of the Time Lords. The portal needs an opening at least 8 blocks wide and 5 tall.
