@@ -8,11 +8,14 @@ Atrium Core Recipe,
 <img width="502" height="252" alt="image" src="https://github.com/user-attachments/assets/c7d2ce3c-7e0b-4988-956a-4a3ac829cafb" />
 
 
+
 Circuits
 Every circuit starts as a Blank Circuit.
 
 Blank Circuit Recipe,
 <img width="497" height="252" alt="image" src="https://github.com/user-attachments/assets/50140b32-d4e3-42d6-8478-a31815c82849" />
+Treeborg Paste and Silicone come from the [[Tree Tapper]].
+
 
 Location Circuit Recipe,
 <img width="500" height="257" alt="image" src="https://github.com/user-attachments/assets/cb6bfcc8-a142-4623-ba57-3b4f49265260" />
