@@ -17,7 +17,7 @@ Surface mode puts you on the ground instead of at an exact height.
 Unlocking dimensions
 Some dimensions start locked in each new VM. The first time you try to jump to one, the VM uses up one of the item below from your inventory
 
-<img width="660" height="520" alt="image" src="https://github.com/user-attachments/assets/e9e50ebc-ebc8-4db6-a7ec-5c546ef26880" />
+<img width="661" height="602" alt="image" src="https://github.com/user-attachments/assets/6880a299-3a51-4103-b58a-028ae68557f3" />
 
 # Dimensional drift
 Every jump into a different dimension has a 1 in 40 chance of throwing you into [[Dimensions#lost-reality|Lost Reality]] instead.
