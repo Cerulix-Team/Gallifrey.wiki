@@ -5,7 +5,7 @@ Gallifrey, Mars, Moonm, Skaro, Mondas, Pete's World, Prehistoric, Classic, Class
 # Gallifrey
 Home of the Time Lords. The portal needs an opening at least 8 blocks wide and 5 tall.
 Biomes: Ash Forest, Birch Forest, Maple Jungle, Moonpine Forest, Plains, Taiga, TARDIS biome, Treeborg Forest, Ulanda Forest and Wasteland. Discover them all for the Wanderer in the Fourth Dimension advancement.
-Mobs: [[Mobs#time-lord|Time Lords]]. Ores: White Point and Sonic Crystal.
+Mobs: Timelords + Cybermen. Ores: White Point and Sonic Crystal.
 # Mars and the Moon
 Airless worlds. Without a [[Space Suit]] you run out of oxygen.
 Gravity: the Moon is about 16.5% of normal, Mars about 38%.
