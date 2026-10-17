@@ -1,4 +1,3 @@
-# Dimensions
 Every portal is lit by using a White Point Star on the frame, unless noted otherwise. Portals remember where you came from, so stepping back through one takes you home.
 # Dimension list
 Gallifrey, Mars, Moonm, Skaro, Mondas, Pete's World, Prehistoric, Classic, Classic Nether, Lost Reality
