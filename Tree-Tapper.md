@@ -6,7 +6,7 @@ Like the Stardew tree tapper, it needs a living tree: the log must have natural 
 Recipe
 		
 <img width="492" height="245" alt="image" src="https://github.com/user-attachments/assets/5085c502-4552-4a14-960e-0de2ba5550f2" />
-
+#Any type of wood plank is acceptable
 
 What it collects
 Place it on the side of a log. It slowly fills over time, up to 3 levels, then you can collect from it.
