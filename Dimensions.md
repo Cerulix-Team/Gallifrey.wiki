@@ -1,6 +1,4 @@
 Every portal is lit by using a White Point Star on the frame, unless noted otherwise. Portals remember where you came from, so stepping back through one takes you home.
-# Dimension list
-Gallifrey, Mars, Moonm, Skaro, Mondas, Pete's World, Prehistoric, Classic, Classic Nether, Lost Reality
 
 # Gallifrey
 Home of the Time Lords. The portal needs an opening at least 8 blocks wide and 5 tall.
