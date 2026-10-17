@@ -15,10 +15,9 @@ It won't work while you are in water or lava.
 You can jump to coordinates, a saved location, another player, or a dimension. Built in: Overworld, Nether, End, Gallifrey, Skaro, Mars, Moon, Mondas, Prehistoric, Classic, Classic Nether and Pete's World. You can also type any other mod's dimension as namespace:id.
 Surface mode puts you on the ground instead of at an exact height.
 Unlocking dimensions
-Some dimensions start locked in each new VM. The first time you try to jump to one, the VM uses up one of the item below from your inventory and unlocks 
-<img width="660" height="520" alt="image" src="https://github.com/user-attachments/assets/e9e50ebc-ebc8-4db6-a7ec-5c546ef26880" />
+Some dimensions start locked in each new VM. The first time you try to jump to one, the VM uses up one of the item below from your inventory
 
-<img width="501" height="262" alt="image" src="https://github.com/user-attachments/assets/70a77111-4722-4e44-a784-827891691af0" />
+<img width="660" height="520" alt="image" src="https://github.com/user-attachments/assets/e9e50ebc-ebc8-4db6-a7ec-5c546ef26880" />
 
 # Dimensional drift
 Every jump into a different dimension has a 1 in 40 chance of throwing you into [[Dimensions#lost-reality|Lost Reality]] instead.
