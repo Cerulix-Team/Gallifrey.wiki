@@ -14,6 +14,7 @@ Every circuit starts as a Blank Circuit.
 
 Blank Circuit Recipe,
 <img width="497" height="252" alt="image" src="https://github.com/user-attachments/assets/50140b32-d4e3-42d6-8478-a31815c82849" />
+
 Treeborg Paste and Silicone come from the [[Tree Tapper]].
 
 
