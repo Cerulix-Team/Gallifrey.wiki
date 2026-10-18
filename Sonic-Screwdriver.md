@@ -13,10 +13,14 @@ Sneak and use the sonic to cycle between modes:
 
 # Power
 A sonic holds 100 power and uses it as you go. Recharge it in a Sonic Workshop.
-Sonic Workshop
+
+## Sonic Workshop
 <img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/04ad9582-b794-4a94-aaa3-a0865957a7dd" />
+
 Use it with a sonic to put the sonic in. It recharges 2 power per second.
+
 Sneak with an empty hand to take the sonic back out.
+
 Use it with an empty hand to open the casing menu and change your sonic's look.
 <img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/45f08ac6-e1c4-48f7-9ec4-0ee3fd553365" />
 # Casings
