@@ -27,7 +27,9 @@ There are 16 casings: Third Doctor, Fourth Doctor, Fifth Doctor, Eighth Doctor, 
 
 
 V uses the shades, like using a sonic.
+
 Shift + V changes mode.
+
 In Scanning mode the shades show a live readout on screen of whatever you're looking at.
 <img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/de5c5bc8-3c1f-4a70-8709-2486d4807b35" />
 # TARDIS Refined Compat
