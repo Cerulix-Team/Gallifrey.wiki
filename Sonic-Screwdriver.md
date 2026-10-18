@@ -15,7 +15,7 @@ Sneak and use the sonic to cycle between modes:
 A sonic holds 100 power and uses it as you go. Recharge it in a Sonic Workshop.
 
 ## Sonic Workshop
-<img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/04ad9582-b794-4a94-aaa3-a0865957a7dd" />
+<img width="502" height="257" alt="image" src="https://github.com/user-attachments/assets/ff1d888c-c577-41eb-adb7-f6c68ea17e4a" />
 
 Use it with a sonic to put the sonic in. It recharges 2 power per second.
 
