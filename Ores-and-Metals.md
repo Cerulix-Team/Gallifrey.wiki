@@ -3,7 +3,8 @@
 
 # Steel
 Raw Steel: raw iron, coal and blaze powder. Blast it into a Steel Ingot.
-Or craft Steel Ingots from iron, gold and Dalekanium.
+
+Or craft Steel Ingots from iron, gold and Dalekanium..
 # Liquid Dalekanium and Metalertanium
 Smelt a Block of Dalekanium to get Liquid Dalekanium.
 <img width="1482" height="35" alt="Screenshot 2026-10-17 232323" src="https://github.com/user-attachments/assets/b2b8c41b-a7be-42e1-b967-7ef54804c62c" />
