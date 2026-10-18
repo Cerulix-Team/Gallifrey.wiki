@@ -3,12 +3,14 @@ Recipe
 <img width="497" height="252" alt="image" src="https://github.com/user-attachments/assets/bb0443af-1dad-4a04-841b-287dc860f3bd" />
 
 
-# Modes
 Sneak and use the sonic to cycle between modes:
+
 **Interaction Mode** = Lights and puts out candles and campfires; opens doors and trapdoors; changes repeater delay; flips levers; presses buttons.
+
 **Overload Mode** = Powers redstone lamps, primes TNT and shatters glass.
+
 **Scanning Mode** = Shows information about the block or mob you're pointing at, in chat.
-<img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/89404a5a-8877-4f6e-908b-fbadd50b965d" />
+
 # Power
 A sonic holds 100 power and uses it as you go. Recharge it in a Sonic Workshop.
 Sonic Workshop
