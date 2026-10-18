@@ -1,2 +1,4 @@
-<img width="672" height="612" alt="image" src="https://github.com/user-attachments/assets/e84e360a-0d5c-4599-b05d-21be3932eb00" />
+
+<img width="952" height="1056" alt="mobs" src="https://github.com/user-attachments/assets/9236d52d-9dfc-431f-9585-b6f62c8b6f5d" />
+
 
