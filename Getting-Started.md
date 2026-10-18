@@ -4,7 +4,7 @@ Minecraft = 1.20.1
 <img width="1482" height="35" alt="Screenshot 2026-10-17 232323" src="https://github.com/user-attachments/assets/f7117547-32f8-46bb-8964-74905b93f116" />
 Loader = Fabric Loader
 <img width="1482" height="35" alt="Screenshot 2026-10-17 232323" src="https://github.com/user-attachments/assets/34347ca8-942c-4f9e-9fb0-a45b83e057c7" />
-Java 17 or = newer
+Java Java = 17 or newer
 <img width="1482" height="35" alt="Screenshot 2026-10-17 232323" src="https://github.com/user-attachments/assets/b6b06366-08e6-4a57-b1ef-ced1a07057c5" />
 
 # Required mods	
