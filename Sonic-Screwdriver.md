@@ -5,7 +5,6 @@ Recipe
 
 # Modes
 Sneak and use the sonic to cycle between modes:
-Mode	What it does
 **Interaction Mode** = Lights and puts out candles and campfires; opens doors and trapdoors; changes repeater delay; flips levers; presses buttons.
 **Overload Mode** = Powers redstone lamps, primes TNT and shatters glass.
 **Scanning Mode** = Shows information about the block or mob you're pointing at, in chat.
