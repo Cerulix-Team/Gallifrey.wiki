@@ -1,6 +1,6 @@
 Every portal is lit by using a White Point Star on the frame, unless noted otherwise. Portals remember where you came from, so stepping back through one takes you home.
 
-<img width="696" height="652" alt="image" src="https://github.com/user-attachments/assets/7a3fb5aa-d817-4f43-aebe-a4ca661a9b30" />
+<img width="696" alt="image" src="https://github.com/user-attachments/assets/7a3fb5aa-d817-4f43-aebe-a4ca661a9b30" />
 
 # Gallifrey
 
