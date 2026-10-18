@@ -7,15 +7,20 @@
 
 # Charge
 Each charge gives 10 jumps.
+
 To refuel, hold an Atrium Core in your other hand and use the VM. One core restores all 10 jumps.
+
 After you arrive, the VM needs 15 seconds to cool down before the next jump.
+
 It won't work while you are in water or lava.
 
 # Destinations
 You can jump to coordinates, a saved location, another player, or a dimension. Built in: Overworld, Nether, End, Gallifrey, Skaro, Mars, Moon, Mondas, Prehistoric, Classic, Classic Nether and Pete's World. You can also type any other mod's dimension as namespace:id.
+
 Surface mode puts you on the ground instead of at an exact height.
-Unlocking dimensions
-Some dimensions start locked in each new VM. The first time you try to jump to one, the VM uses up one of the item below from your inventory
+
+## Unlocking dimensions
+Some dimensions start locked in each new VM. The first time you try to jump to one, the VM uses up one of the items below from your inventory.
 
 <img width="661" height="602" alt="image" src="https://github.com/user-attachments/assets/6880a299-3a51-4103-b58a-028ae68557f3" />
 
