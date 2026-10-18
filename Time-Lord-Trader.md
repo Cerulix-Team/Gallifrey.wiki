@@ -1,6 +1,6 @@
 A villager profession. Place a Gallifreyan Workbench near an unemployed villager and it becomes a Time Lord Trader.
 
-## Gallifreyan Workbench recipe:
+# Gallifreyan Workbench recipe:
 <img width="495" height="250" alt="image" src="https://github.com/user-attachments/assets/f6cf47e5-4dd8-4a50-a073-6d7fd552c32e" />
 
-# any plank type accepted
+#Any type of wood plank is acceptable
