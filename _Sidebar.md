@@ -1,45 +1,28 @@
 [[Home]]
 
 # Basics
-
-[[Getting Started]]
-
-[[Dimensions]]
+## [[Getting Started]]
+## [[Dimensions]]
 
 # Gadgets
-
-[[Vortex Manipulator]]
-
-[[Sonic Screwdriver]]
-
-[[Space Suit]]
+## [[Vortex Manipulator]]
+## [[Sonic Screwdriver]]
+## [[Space Suit]]
 
 # Crafting
-
-[[Atrium and Circuits]]
-
-[[Ores and Metals]]
-
-[[Tools and Armour]]
-
-[[Clothing and Accessory Slots]]
-
-[[Tree Tapper]]
-
-[[Wood Sets]]
+## [[Atrium and Circuits]]
+## [[Ores and Metals]]
+## [[Tools and Armour]]
+## [[Clothing and Accessory Slots]]
+## [[Tree Tapper]]
+## [[Wood Sets]]
 
 # World
-
-[[Mobs]]
-
-[[Time Lord Trader]]
+## [[Mobs]]
+## [[Time Lord Trader]]
 
 # Reference
-
-[[Game Rules]]
-
-[[Title Screen]]
-
-[[Advancements]]
-
-[[Compatibility]]
+## [[Game Rules]]
+## [[Title Screen]]
+## [[Advancements]]
+## [[Compatibility]]
