@@ -26,6 +26,7 @@ Use it with an empty hand to open the casing menu and change your sonic's look.
 # Casings
 <img width="1600" alt="image" src="https://github.com/user-attachments/assets/0fe66859-25c2-4cf1-9fdb-8671914dbaee" />
 # Sonic Shades
+
 <img width="496" height="255" alt="image" src="https://github.com/user-attachments/assets/c3b5ac77-295d-4c0c-8fac-08fffcabe6f1" />
 
 
