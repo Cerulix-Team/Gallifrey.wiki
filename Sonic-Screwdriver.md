@@ -24,7 +24,8 @@ Sneak with an empty hand to take the sonic back out.
 Use it with an empty hand to open the casing menu and change your sonic's look.
 <img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/45f08ac6-e1c4-48f7-9ec4-0ee3fd553365" />
 # Casings
-<img width="1960" height="1288" alt="image" src="https://github.com/user-attachments/assets/72c8ef21-7cde-46d8-af4f-330c2b0562eb" />
+<img width="1960" alt="image" src="https://github.com/user-attachments/assets/72c8ef21-7cde-46d8-af4f-330c2b0562eb" />
+*this image IS NOT the gui for the workshop
 
 # Sonic Shades
 <img width="496" height="255" alt="image" src="https://github.com/user-attachments/assets/c3b5ac77-295d-4c0c-8fac-08fffcabe6f1" />
