@@ -1,1 +1,1 @@
-<img width="1376" alt="advancements_radiostatic" src="https://github.com/user-attachments/assets/69764153-7c8f-4801-85f3-3a92541b9c09" />
+<img width="1376" alt="advancements" src="https://github.com/user-attachments/assets/589e2ecf-76f7-480c-9c09-b543735a7ff4" />
