@@ -15,7 +15,7 @@ Sneak and use the sonic to cycle between modes:
 A sonic holds 100 power and uses it as you go. Recharge it in a Sonic Workshop.
 
 ## Sonic Workshop
-<img width="1960" alt="image" src="https://github.com/user-attachments/assets/97d2a9aa-349f-455b-9ec4-4dccebce25c6" />
+<img width="495" height="247" alt="image" src="https://github.com/user-attachments/assets/b1ebb37c-7585-4a22-bc74-3e0dd07e593a" />
 
 Use it with a sonic to put the sonic in. It recharges 2 power per second.
 
@@ -24,7 +24,7 @@ Sneak with an empty hand to take the sonic back out.
 Use it with an empty hand to open the casing menu and change your sonic's look.
 <img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/45f08ac6-e1c4-48f7-9ec4-0ee3fd553365" />
 # Casings
-<img width="1386" alt="image" src="https://github.com/user-attachments/assets/3966e008-46f0-42d8-b969-81642ab61a2a" />
+<img width="1960" height="1288" alt="image" src="https://github.com/user-attachments/assets/72c8ef21-7cde-46d8-af4f-330c2b0562eb" />
 
 # Sonic Shades
 <img width="496" height="255" alt="image" src="https://github.com/user-attachments/assets/c3b5ac77-295d-4c0c-8fac-08fffcabe6f1" />
