@@ -1,5 +1,5 @@
 # Atrium
-Atrium Ore generates in the Overworld, Atrium Ore Drops Atrium
+Atrium Ore generates in the Overworld, Atrium Ore Drops Atrium.
 
 ## Energized Atrium Recipe,
 <img width="502" height="247" alt="image" src="https://github.com/user-attachments/assets/8328e5b7-fb19-47e1-9e56-e6bf2d7a1a0e" />
