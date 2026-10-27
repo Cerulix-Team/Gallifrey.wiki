@@ -24,8 +24,7 @@ Sneak with an empty hand to take the sonic back out.
 Use it with an empty hand to open the casing menu and change your sonic's look.
 <img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/45f08ac6-e1c4-48f7-9ec4-0ee3fd553365" />
 # Casings
-There are 16 casings: Third Doctor, Fourth Doctor, Fifth Doctor, Eighth Doctor, War Doctor, War Master, Copper Cane, Blue's Sonic, Ricks Portal Gun, Aperture Gun, D0 Gun, Deo's Hammer, Missy Umbrella, Glückspiel Sonic, Blunt, and Alastor's Staff.
-<img width="1482" height="35" alt="image" src="https://github.com/user-attachments/assets/8bd98cdd-e351-4bc5-be2a-261f552e1f9b" />
+<img width="1600" height="1168" alt="image" src="https://github.com/user-attachments/assets/0fe66859-25c2-4cf1-9fdb-8671914dbaee" />
 # Sonic Shades
 <img width="496" height="255" alt="image" src="https://github.com/user-attachments/assets/c3b5ac77-295d-4c0c-8fac-08fffcabe6f1" />
 
