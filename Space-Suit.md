@@ -1,3 +1,3 @@
-<img width="685" height="645" alt="image" src="https://github.com/user-attachments/assets/9cca0fa4-d396-4f53-a3bc-dd533f4b254b" />
+<img width="992" alt="image" src="https://github.com/user-attachments/assets/15241a82-f897-4823-8a7a-a1ef8b4bb4d8" />
 
 **With Ad Astra installed, its space suits protect you on Gallifrey's airless worlds too**
