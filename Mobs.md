@@ -1,4 +1,4 @@
 
-<img width="952" height="1056" alt="mobs" src="https://github.com/user-attachments/assets/9236d52d-9dfc-431f-9585-b6f62c8b6f5d" />
+<img width="1020" alt="mobs" src="https://github.com/user-attachments/assets/03d1963f-2674-4c54-b7cb-5443f7d397dd" />
 
 
