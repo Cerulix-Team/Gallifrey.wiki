@@ -1,6 +1,7 @@
 # Ores
 
-NEW_ORES_IMAGE
+<img width="1108" alt="ores" src="https://github.com/user-attachments/assets/7f63884a-0fe1-4be2-ace9-9c3ac6938e60" />
+
 
 # Steel
 
